@@ -1,0 +1,13 @@
+system,path,driver,beta,error
+Rainfed,Structure,N,-0.00998324,0.0399075
+Rainfed,Structure,Mach,0.126831,0.0402898
+Rainfed,Structure,SM,0.268719,0.0517548
+Rainfed,Physiology,N,0.095016,0.0296595
+Rainfed,Physiology,Mach,-0.0200188,0.0299426
+Rainfed,Physiology,SM,0.365404,0.0384671
+Irrigated,Structure,N,-0.0714111,0.0525774
+Irrigated,Structure,Mach,0.0169054,0.0446234
+Irrigated,Structure,SM,0.184053,0.0659774
+Irrigated,Physiology,N,0.221617,0.0431757
+Irrigated,Physiology,Mach,0.094768,0.0542872
+Irrigated,Physiology,SM,0.632552,0.0541771
